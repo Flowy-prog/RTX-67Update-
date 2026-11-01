@@ -26,18 +26,18 @@ local dof = Instance.new("DepthOfFieldEffect", Lighting)
 dof.FarIntensity = 0.85 
 dof.FocusDistance = 7 
 dof.InFocusRadius = 10
-dof.NearIntensity = 0.1
+dof.NearIntensity = 0.2
 
 
 local cc = Instance.new("ColorCorrectionEffect", Lighting)
 cc.Contrast = 0.3 
-cc.Saturation = 0.40 
-cc.Brightness = -0.02
+cc.Saturation = 0.42 
+cc.Brightness = -0.01
 
 
 local rays = Instance.new("SunRaysEffect", Lighting)
-rays.Intensity = 0.50
-rays.Spread = 5.0
+rays.Intensity = 2.50
+rays.Spread = 10.0
 
 
 for _, v in pairs(Workspace:GetDescendants()) do
