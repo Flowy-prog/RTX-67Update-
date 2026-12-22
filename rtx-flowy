@@ -24,20 +24,20 @@ bloom.Threshold = 0.5
 
 local dof = Instance.new("DepthOfFieldEffect", Lighting)
 dof.FarIntensity = 0.85 
-dof.FocusDistance = 7 
+dof.FocusDistance = 10 
 dof.InFocusRadius = 10
 dof.NearIntensity = 0.2
 
 
 local cc = Instance.new("ColorCorrectionEffect", Lighting)
 cc.Contrast = 0.3 
-cc.Saturation = 0.42 
-cc.Brightness = -0.01
+cc.Saturation = 0.45 
+cc.Brightness = -0.02
 
 
 local rays = Instance.new("SunRaysEffect", Lighting)
-rays.Intensity = 2.50
-rays.Spread = 10.0
+rays.Intensity = 4.50
+rays.Spread = 20.0
 
 
 for _, v in pairs(Workspace:GetDescendants()) do
