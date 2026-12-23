@@ -30,7 +30,7 @@ dof.NearIntensity = 0.2
 
 
 local cc = Instance.new("ColorCorrectionEffect", Lighting)
-cc.Contrast = 0.3 
+cc.Contrast = 0.4 
 cc.Saturation = 0.45 
 cc.Brightness = -0.02
 
